@@ -2,7 +2,7 @@ export const heroContent = {
   headline: ["More Than", "Retail."],
   subheadline: "A Global Destination.",
   tagline: "Where Brands Become Experiences.",
-  videoUrl: "https://videos.pexels.com/video-files/34529189/14629584_3840_2160_60fps.mp4",
+  videoUrl: "/videos/hero.mp4",
   fallbackImage: "/images/hero-overlay.jpg",
 };
 
@@ -63,17 +63,17 @@ export const luxuryExperience = {
     {
       title: "Fashion Avenue",
       description: "A dedicated luxury boulevard spanning 440,000 sqft, home to the world's most coveted fashion houses.",
-      image: "https://images.pexels.com/photos/33517294/pexels-photo-33517294.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      image: "/images/prada.jpeg",
     },
     {
       title: "VIP Personal Shopping",
       description: "Private suites, dedicated stylists, and bespoke experiences for ultra-high-net-worth clients.",
-      image: "https://images.pexels.com/photos/33257668/pexels-photo-33257668.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      image: "/images/jewelry.jpeg",
     },
     {
       title: "Exclusive Collections",
       description: "Limited editions, regional exclusives, and first-to-market launches from global luxury houses.",
-      image: "https://images.pexels.com/photos/28697832/pexels-photo-28697832.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      image: "/images/watches.webp",
     },
   ],
 };
@@ -90,9 +90,9 @@ export const diningLifestyle = {
     { name: "LPM Restaurant", cuisine: "French", tier: "Luxury" },
   ],
   images: [
-    "https://images.pexels.com/photos/1872892/pexels-photo-1872892.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
-    "https://images.pexels.com/photos/29000038/pexels-photo-29000038.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
-    "https://images.pexels.com/photos/8856555/pexels-photo-8856555.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+    "/images/dining1.webp",
+   "/images/dining2.jpeg",
+    "/images/dining3.jpeg",
   ],
 };
 
@@ -105,7 +105,7 @@ export const entertainment = {
       description: "One of the world's largest suspended aquariums with 33,000+ marine animals.",
       metric: "33,000+",
       metricLabel: "Marine Animals",
-      videoUrl: "https://videos.pexels.com/video-files/36924752/15642477_3840_2160_60fps.mp4",
+      videoUrl: "/videos/aquarium.mp4",
     },
     {
       name: "Dubai Ice Rink",
@@ -148,19 +148,19 @@ export const eventsSponsorship = {
       title: "Brand Activations",
       description: "Pop-up experiences, product launches, and immersive brand installations.",
       icon: "🎯",
-      image: "https://images.pexels.com/photos/29708240/pexels-photo-29708240.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      image: "/images/stage.webp",
     },
     {
       title: "Live Entertainment",
       description: "Concerts, performances, and cultural events that captivate millions.",
       icon: "🎵",
-      image: "https://images.pexels.com/photos/17315442/pexels-photo-17315442.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      image: "/images/entertainmentLive.jpeg",
     },
     {
       title: "Corporate Events",
       description: "World-class conference and event facilities in the heart of Dubai.",
       icon: "🏢",
-      image: "https://images.pexels.com/photos/17513729/pexels-photo-17513729.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      image: "/images/events.jpeg",
     },
   ],
   sponsorshipTiers: [
@@ -180,7 +180,7 @@ export const eventsSponsorship = {
       features: ["Shared visibility", "Seasonal campaigns", "Social amplification", "Co-branded events"],
     },
   ],
-  concertVideoUrl: "https://videos.pexels.com/video-files/12525522/12525522-uhd_3840_2160_60fps.mp4",
+  concertVideoUrl: "/videos/concert.mp4",
 };
 
 export const navigationItems = [
@@ -221,22 +221,22 @@ export const ctaContent = {
 
 export const mediaAssets = {
   videos: {
-    hero: "https://videos.pexels.com/video-files/34529189/14629584_3840_2160_60fps.mp4",
-    mall: "https://videos.pexels.com/video-files/17864341/17864341-uhd_3840_2160_30fps.mp4",
-    mallTour: "https://videos.pexels.com/video-files/34738710/14726379_3840_2160_30fps.mp4",
-    skyline: "https://videos.pexels.com/video-files/34529274/14629596_3840_2160_60fps.mp4",
-    marina: "https://videos.pexels.com/video-files/5057528/5057528-uhd_3840_2160_25fps.mp4",
-    aquarium: "https://videos.pexels.com/video-files/36924752/15642477_3840_2160_60fps.mp4",
-    concert: "https://videos.pexels.com/video-files/12525522/12525522-uhd_3840_2160_60fps.mp4",
-  },
+  hero: "/videos/hero.mp4",
+  mall: "/videos/mall.mp4",
+  mallTour: "/videos/mall-tour.mp4",
+  skyline: "/videos/skyline.mp4",
+  marina: "/videos/marina.mp4",
+  aquarium: "/videos/aquarium.mp4",
+  concert: "/videos/concert.mp4",
+},
   images: {
     heroOverlay: "/images/hero-overlay.jpg",
     luxuryInterior: "/images/luxury-interior.jpg",
-    prada: "https://images.pexels.com/photos/33517294/pexels-photo-33517294.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
-    watches: "https://images.pexels.com/photos/28697832/pexels-photo-28697832.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
-    jewelry: "https://images.pexels.com/photos/33257668/pexels-photo-33257668.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
-    dining1: "https://images.pexels.com/photos/1872892/pexels-photo-1872892.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
-    dining2: "https://images.pexels.com/photos/29000038/pexels-photo-29000038.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
-    stage: "https://images.pexels.com/photos/29708240/pexels-photo-29708240.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+    prada: "/images/prada.jpeg",
+    watches: "/images/watches.webp",
+    jewelry: "/images/jewelry.jpeg",
+    dining1: "/images/dining1.webp",
+    dining2: "/images/dining2.jpeg",
+    stage: "/images/stage.webp",
   },
 };
