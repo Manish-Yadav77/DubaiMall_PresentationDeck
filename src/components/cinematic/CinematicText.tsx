@@ -8,14 +8,22 @@ interface CinematicTextProps {
   staggerChildren?: number;
 }
 
-export function CinematicText({ text, className = "", delay = 0, staggerChildren = 0.03 }: CinematicTextProps) {
-  const { ref, inView } = useInView({ threshold: 0.3, triggerOnce: true });
+export function CinematicText({
+  text,
+  className = "",
+  delay = 0,
+  staggerChildren = 0.045,
+}: CinematicTextProps) {
+  const { ref, inView } = useInView({
+    threshold: 0.15,
+    triggerOnce: true,
+  });
+
   const words = text.split(" ");
 
   const container = {
-    hidden: { opacity: 0 },
+    hidden: {},
     visible: {
-      opacity: 1,
       transition: {
         staggerChildren,
         delayChildren: delay,
@@ -24,12 +32,17 @@ export function CinematicText({ text, className = "", delay = 0, staggerChildren
   };
 
   const child = {
-    hidden: { opacity: 0, y: 20 },
+    hidden: {
+      opacity: 0,
+      y: 14,
+    },
+
     visible: {
       opacity: 1,
       y: 0,
+
       transition: {
-        duration: 0.6,
+        duration: 0.65,
         ease: [0.16, 1, 0.3, 1] as const,
       },
     },
@@ -45,9 +58,9 @@ export function CinematicText({ text, className = "", delay = 0, staggerChildren
     >
       {words.map((word, i) => (
         <motion.span
-          key={i}
+          key={`${word}-${i}`}
           variants={child}
-          className="inline-block mr-[0.25em]"
+          className="inline-block mr-[0.28em] will-change-transform"
         >
           {word}
         </motion.span>

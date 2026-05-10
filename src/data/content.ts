@@ -2,7 +2,7 @@ export const heroContent = {
   headline: ["More Than", "Retail."],
   subheadline: "A Global Destination.",
   tagline: "Where Brands Become Experiences.",
-  videoUrl: "/videos/hero.mp4",
+  videoUrl: "/videos/Hero.mp4",
   fallbackImage: "/images/hero-overlay.jpg",
 };
 
@@ -105,7 +105,7 @@ export const entertainment = {
       description: "One of the world's largest suspended aquariums with 33,000+ marine animals.",
       metric: "33,000+",
       metricLabel: "Marine Animals",
-      videoUrl: "/videos/aquarium.mp4",
+      videoUrl: "/videos/Aquarium.mp4",
     },
     {
       name: "Dubai Ice Rink",
@@ -180,7 +180,7 @@ export const eventsSponsorship = {
       features: ["Shared visibility", "Seasonal campaigns", "Social amplification", "Co-branded events"],
     },
   ],
-  concertVideoUrl: "/videos/concert.mp4",
+  concertVideoUrl: "/videos/Concert.mp4",
 };
 
 export const navigationItems = [
@@ -221,13 +221,13 @@ export const ctaContent = {
 
 export const mediaAssets = {
   videos: {
-  hero: "/videos/hero.mp4",
-  mall: "/videos/mall.mp4",
-  mallTour: "/videos/mall-tour.mp4",
-  skyline: "/videos/skyline.mp4",
-  marina: "/videos/marina.mp4",
-  aquarium: "/videos/aquarium.mp4",
-  concert: "/videos/concert.mp4",
+  hero: "/videos/Hero.mp4",
+  mall: "/videos/Mall.mp4",
+  mallTour: "/videos/Mall-Tour.mp4",
+  skyline: "/videos/Skyline.mp4",
+  marina: "/videos/Marina.mp4",
+  aquarium: "/videos/Aquarium.mp4",
+  concert: "/videos/Concert.mp4",
 },
   images: {
     heroOverlay: "/images/hero-overlay.jpg",

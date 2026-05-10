@@ -11,9 +11,9 @@ export function LoadingScreen({ onComplete }: LoadingScreenProps) {
   useEffect(() => {
     const timers = [
       setTimeout(() => setPhase(1), 300),
-      setTimeout(() => setPhase(2), 1200),
-      setTimeout(() => setPhase(3), 2400),
-      setTimeout(() => onComplete(), 3200),
+      setTimeout(() => setPhase(2), 900),
+      setTimeout(() => setPhase(3), 1700),
+      setTimeout(() => onComplete(), 2200),
     ];
     return () => timers.forEach(clearTimeout);
   }, [onComplete]);
@@ -49,7 +49,7 @@ export function LoadingScreen({ onComplete }: LoadingScreenProps) {
               <h1 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight">
                 Dubai Mall
               </h1>
-              <p className="text-xs uppercase tracking-[0.4em] text-accent-gold/60 mt-3">
+              <p className="text-xs uppercase tracking-[0.28em] text-accent-gold/60 mt-3">
                 Interactive Experience
               </p>
             </motion.div>
@@ -58,7 +58,7 @@ export function LoadingScreen({ onComplete }: LoadingScreenProps) {
           {/* Loading bar */}
           <motion.div
             initial={{ width: 0 }}
-            animate={{ width: phase >= 2 ? 200 : phase >= 1 ? 100 : 0 }}
+            animate={{ width: phase >= 2 ? 180 : phase >= 1 ? 100 : 0 }}
             transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
             className="h-[1px] bg-gradient-to-r from-transparent via-accent-gold to-transparent mt-12"
           />
