@@ -14,7 +14,7 @@ export function Footer() {
   };
 
   return (
-    <footer className="relative py-16 border-t border-white/5">
+    <footer className="relative py-12 md:py-16 border-t border-white/5">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           <Link to="/" onClick={scrollToTop} className="flex items-center gap-3 group">
@@ -56,7 +56,7 @@ export function Footer() {
             <motion.div
               animate={{ y: [0, -4, 0] }}
               transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
-              className="w-[1px] h-6 bg-gradient-to-t from-current to-transparent"
+              className="w-px h-6 bg-linear-to-t from-current to-transparent"
             />
             <span className="text-xs uppercase tracking-[0.2em]">Back to Top</span>
           </motion.button>

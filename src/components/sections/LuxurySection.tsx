@@ -11,7 +11,7 @@ export function LuxurySection() {
       className="relative overflow-hidden py-24 md:py-36 bg-bg-primary"
     >
       {/* Decorative Accent */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-20 bg-gradient-to-b from-accent-gold/40 to-transparent" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-20 bg-linear-to-b from-accent-gold/40 to-transparent" />
 
       <div className="max-w-[1450px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Heading */}
@@ -85,7 +85,7 @@ function LuxuryFeature({
         }}
         className="relative group"
       >
-        <div className="relative overflow-hidden rounded-[28px] aspect-[16/10]">
+        <div className="relative overflow-hidden rounded-[28px] aspect-16/10">
           <img
             src={feature.image}
             alt={feature.title}
@@ -96,7 +96,7 @@ function LuxuryFeature({
               object-cover
 
               transition-transform
-              duration-[1800ms]
+              duration-1800
               ease-out
 
               group-hover:scale-[1.03]
@@ -104,10 +104,10 @@ function LuxuryFeature({
           />
 
           {/* Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent" />
 
           {/* Accent Line */}
-          <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-accent-gold/50 to-transparent" />
+          <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-accent-gold/50 to-transparent" />
         </div>
       </motion.div>
 
@@ -145,7 +145,7 @@ function LuxuryFeature({
             font-bold
             text-white
 
-            leading-[1]
+            leading-none
 
             text-3xl
             sm:text-4xl

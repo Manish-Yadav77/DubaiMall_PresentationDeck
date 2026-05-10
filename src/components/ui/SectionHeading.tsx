@@ -43,7 +43,7 @@ export function SectionHeading({
           ease: [0.16, 1, 0.3, 1],
         }}
         className={`
-          h-[2px]
+          h-0.5
           bg-accent-gold
           mb-6
           ${align === "center" ? "mx-auto" : ""}

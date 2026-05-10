@@ -64,7 +64,7 @@ export function MainExperience() {
               <HeroSection />
 
               {/* Metrics */}
-              <section className="w-full border-t border-white/5 border-b border-white/5 bg-black">
+              <section className="w-full border-t border-b border-white/5 bg-black">
                 <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
                   <MetricsBar />
                 </div>

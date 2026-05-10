@@ -23,8 +23,8 @@ export function SectionDivider({
         items-center
         justify-center
 
-        py-10
-        md:py-14
+        py-1
+        md:py-4
       "
     >
       {/* Line */}
@@ -43,7 +43,7 @@ export function SectionDivider({
 
           h-px
 
-          bg-gradient-to-r
+          bg-linear-to-r
           from-transparent
           via-accent-gold/25
           to-transparent

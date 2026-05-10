@@ -53,7 +53,7 @@ export function LeasingPage() {
   return (
     <div className="min-h-screen bg-bg-primary">
       {/* Hero */}
-      <section className="relative h-[100vh] flex items-center justify-center overflow-hidden">
+      <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <VideoBackground
           src={mediaAssets.videos.mallTour}
           overlayOpacity={0.65}

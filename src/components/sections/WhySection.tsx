@@ -30,7 +30,7 @@ export function WhySection() {
       </div>
 
       {/* Gradient Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black z-[1]" />
+      <div className="absolute inset-0 bg-linear-to-b from-black/80 via-black/60 to-black z-1" />
 
       {/* Content */}
       <div className="relative z-10 w-full max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
@@ -137,12 +137,12 @@ export function WhySection() {
                   rounded-2xl
                   border
                   border-white/5
-                  bg-white/[0.02]
+                  bg-white/2
                   px-5
                   py-5
                 "
               >
-                <span className="mt-2 w-2 h-2 rounded-full bg-accent-gold flex-shrink-0" />
+                <span className="mt-2 w-2 h-2 rounded-full bg-accent-gold shrink-0" />
 
                 <span className="text-sm md:text-base text-text-secondary leading-relaxed font-light">
                   {highlight}

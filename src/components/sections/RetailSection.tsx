@@ -68,7 +68,7 @@ export function RetailSection() {
               initial={{ opacity: 0 }}
               animate={metricsInView ? { opacity: 1 } : { opacity: 0 }}
               transition={{ duration: 0.8, delay: 0.1 }}
-              className="hidden md:block w-[1px] h-20 bg-white/10"
+              className="hidden md:block w-px h-20 bg-white/10"
             />
             <motion.div
               initial={{ opacity: 0, y: 20 }}

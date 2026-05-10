@@ -22,7 +22,7 @@ export function CTASection() {
             initial={{ width: 0 }}
             animate={inView ? { width: 80 } : { width: 0 }}
             transition={{ duration: 0.8 }}
-            className="h-[1px] bg-accent-gold mx-auto mb-8"
+            className="h-px bg-accent-gold mx-auto mb-8"
           />
           <motion.h2
             initial={{ opacity: 0, y: 40 }}

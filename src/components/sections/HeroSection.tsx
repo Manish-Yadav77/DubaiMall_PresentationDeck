@@ -18,7 +18,7 @@ export function HeroSection() {
       />
 
       {/* Film grain overlay */}
-      <div className="absolute inset-0 film-grain pointer-events-none" />
+      <div className="absolute inset-0 pointer-events-none" />
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center px-6 md:px-12">
@@ -27,7 +27,7 @@ export function HeroSection() {
           initial={{ opacity: 0, width: 0 }}
           animate={{ opacity: 1, width: 120 }}
           transition={{ duration: 1.2, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
-          className="h-[1px] bg-accent-gold mb-8"
+          className="h-px bg-accent-gold mb-8"
         />
 
         {/* Main Headlines */}
@@ -96,7 +96,7 @@ export function HeroSection() {
         <motion.div
           animate={{ y: [0, 8, 0] }}
           transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
-          className="w-[1px] h-8 bg-gradient-to-b from-accent-gold/60 to-transparent"
+          className="w-px h-8 bg-linear-to-b from-accent-gold/60 to-transparent"
         />
       </motion.div>
     </section>

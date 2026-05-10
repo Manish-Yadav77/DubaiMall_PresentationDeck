@@ -1,21 +1,34 @@
 interface MarqueeProps {
   items: string[];
-  speed?: number;
   separator?: string;
 }
 
-export function Marquee({ items, separator = "✦" }: MarqueeProps) {
-  const content = items.join(` ${separator} `) + ` ${separator} `;
+export function Marquee({
+  items,
+  separator = "•",
+}: MarqueeProps) {
+  const content = [...items, ...items]
+    .join(` ${separator} `);
 
   return (
-    <div className="overflow-hidden py-6 border-y border-white/5">
-      <div className="flex whitespace-nowrap animate-marquee">
-        <span className="text-2xl md:text-3xl font-display text-white/20 tracking-wider px-4">
-          {content}
-        </span>
-        <span className="text-2xl md:text-3xl font-display text-white/20 tracking-wider px-4">
-          {content}
-        </span>
+    <div className="relative overflow-hidden py-4 md:py-5 border-y border-white/5 bg-black/20">
+      {/* Left fade */}
+      <div className="pointer-events-none absolute left-0 top-0 z-10 h-full w-16 bg-linear-to-r from-bg-primary to-transparent" />
+
+      {/* Right fade */}
+      <div className="pointer-events-none absolute right-0 top-0 z-10 h-full w-16 bg-linear-to-l from-bg-primary to-transparent" />
+
+      <div className="flex w-max animate-marquee">
+        {[...Array(4)].map((_, i) => (
+          <div
+            key={i}
+            className="flex shrink-0 items-center"
+          >
+            <span className="px-6 text-xs md:text-sm uppercase tracking-[0.28em] text-white/35 whitespace-nowrap">
+              {content}
+            </span>
+          </div>
+        ))}
       </div>
     </div>
   );

@@ -323,13 +323,18 @@
 
 @keyframes marquee {
   from {
-    transform: translateX(0);
+    transform: translate3d(0, 0, 0);
   }
 
   to {
-    transform: translateX(-50%);
+    transform: translate3d(-50%, 0, 0);
   }
 }
+
+@utility animate-marquee {
+  animation: marquee 10s linear infinite;
+}
+
 
 @utility animate-shimmer {
   animation: shimmer 3s ease-in-out infinite;
@@ -344,9 +349,6 @@
   animation: pulse-gold 2s ease-in-out infinite;
 }
 
-@utility animate-marquee {
-  animation: marquee 30s linear infinite;
-}
 
 /* =========================================================
    LINE REVEAL

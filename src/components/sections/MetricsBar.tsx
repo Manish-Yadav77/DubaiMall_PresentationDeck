@@ -9,7 +9,7 @@ export function MetricsBar() {
   return (
     <section ref={ref} className="relative py-20 md:py-28 overflow-hidden">
       {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-r from-bg-surface via-bg-primary to-bg-surface" />
+      <div className="absolute inset-0 bg-linear-to-r from-bg-surface via-bg-primary to-bg-surface" />
       <div className="absolute inset-0 border-y border-white/5" />
 
       <motion.div

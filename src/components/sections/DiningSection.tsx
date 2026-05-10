@@ -11,7 +11,7 @@ export function DiningSection() {
   return (
     <section id="dining" className="relative py-32 md:py-48 overflow-hidden">
       {/* Ambient background */}
-      <div className="absolute inset-0 bg-gradient-to-b from-bg-primary via-bg-surface to-bg-primary" />
+      <div className="absolute inset-0 bg-linear-to-b from-bg-primary via-bg-surface to-bg-primary" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12">
         <SectionHeading
@@ -27,7 +27,7 @@ export function DiningSection() {
               initial={{ opacity: 0, y: 40 }}
               animate={imagesInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
               transition={{ duration: 0.8, delay: i * 0.15 }}
-              className="relative group overflow-hidden rounded-xl aspect-[4/3]"
+              className="relative group overflow-hidden rounded-xl aspect-4/3"
             >
               <img
                 src={img}
@@ -35,7 +35,7 @@ export function DiningSection() {
                 className="w-full h-full object-cover transition-transform duration-[1.5s] group-hover:scale-110"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-bg-primary/80 via-bg-primary/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500" />
+              <div className="absolute inset-0 bg-linear-to-t from-bg-primary/80 via-bg-primary/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500" />
             </motion.div>
           ))}
         </div>

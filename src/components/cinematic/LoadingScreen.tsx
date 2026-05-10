@@ -24,7 +24,7 @@ export function LoadingScreen({ onComplete }: LoadingScreenProps) {
         <motion.div
           exit={{ opacity: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="fixed inset-0 z-[100] bg-bg-primary flex flex-col items-center justify-center"
+          className="fixed inset-0 z-100 bg-bg-primary flex flex-col items-center justify-center"
         >
           {/* Logo */}
           <motion.div
@@ -60,7 +60,7 @@ export function LoadingScreen({ onComplete }: LoadingScreenProps) {
             initial={{ width: 0 }}
             animate={{ width: phase >= 2 ? 180 : phase >= 1 ? 100 : 0 }}
             transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-            className="h-[1px] bg-gradient-to-r from-transparent via-accent-gold to-transparent mt-12"
+            className="h-px bg-linear-to-r from-transparent via-accent-gold to-transparent mt-12"
           />
         </motion.div>
       )}

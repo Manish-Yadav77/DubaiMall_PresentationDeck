@@ -77,15 +77,15 @@ export function FloatingNavbar() {
         >
           <motion.span
             animate={menuOpen ? { rotate: 45, y: 6 } : { rotate: 0, y: 0 }}
-            className="block w-6 h-[1px] bg-white/70 group-hover:bg-accent-gold transition-colors"
+            className="block w-6 h-px bg-white/70 group-hover:bg-accent-gold transition-colors"
           />
           <motion.span
             animate={menuOpen ? { opacity: 0 } : { opacity: 1 }}
-            className="block w-4 h-[1px] bg-white/70 group-hover:bg-accent-gold transition-colors ml-auto"
+            className="block w-4 h-px bg-white/70 group-hover:bg-accent-gold transition-colors ml-auto"
           />
           <motion.span
             animate={menuOpen ? { rotate: -45, y: -6 } : { rotate: 0, y: 0 }}
-            className="block w-6 h-[1px] bg-white/70 group-hover:bg-accent-gold transition-colors"
+            className="block w-6 h-px bg-white/70 group-hover:bg-accent-gold transition-colors"
           />
         </button>
       </motion.header>
@@ -219,10 +219,10 @@ export function FloatingNavbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed top-0 left-0 right-0 z-50 h-[2px] bg-transparent"
+            className="fixed top-0 left-0 right-0 z-50 h-0.5 bg-transparent"
           >
             <motion.div
-              className="h-full bg-gradient-to-r from-accent-gold to-accent-gold-light"
+              className="h-full bg-linear-to-r from-accent-gold to-accent-gold-light"
               style={{ width: `${(navigationItems.findIndex(i => i.id === activeSection) + 1) / navigationItems.length * 100}%` }}
               transition={{ duration: 0.3 }}
             />
