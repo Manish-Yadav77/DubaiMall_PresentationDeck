@@ -24,7 +24,7 @@ export function Marquee({
             key={i}
             className="flex shrink-0 items-center"
           >
-            <span className="px-6 text-xs md:text-sm uppercase tracking-[0.28em] text-white/35 whitespace-nowrap">
+            <span className="px-12 text-xs md:text-2xl uppercase tracking-[0.28rem] text-white/35 whitespace-nowrap">
               {content}
             </span>
           </div>
