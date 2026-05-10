@@ -1,7 +1,11 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+
 import { FloatingNavbar } from "@/components/navigation/FloatingNavbar";
+
 import { LoadingScreen } from "@/components/cinematic/LoadingScreen";
+import { SectionDivider } from "@/components/cinematic/SectionDivider";
+
 import { HeroSection } from "@/components/sections/HeroSection";
 import { MetricsBar } from "@/components/sections/MetricsBar";
 import { WhySection } from "@/components/sections/WhySection";
@@ -12,19 +16,18 @@ import { EntertainmentSection } from "@/components/sections/EntertainmentSection
 import { EventsSection } from "@/components/sections/EventsSection";
 import { CTASection } from "@/components/sections/CTASection";
 import { Footer } from "@/components/sections/Footer";
-import { SectionDivider } from "@/components/cinematic/SectionDivider";
 
 export function MainExperience() {
   const [isLoading, setIsLoading] = useState(true);
   const [showContent, setShowContent] = useState(false);
 
   useEffect(() => {
-    // Prevent scroll during loading
     if (isLoading) {
       document.body.style.overflow = "hidden";
     } else {
       document.body.style.overflow = "";
     }
+
     return () => {
       document.body.style.overflow = "";
     };
@@ -32,7 +35,10 @@ export function MainExperience() {
 
   const handleLoadingComplete = () => {
     setIsLoading(false);
-    setTimeout(() => setShowContent(true), 100);
+
+    setTimeout(() => {
+      setShowContent(true);
+    }, 100);
   };
 
   return (
@@ -47,51 +53,83 @@ export function MainExperience() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8 }}
-            className="relative"
+            className="relative overflow-hidden bg-black text-white"
           >
             {/* Navigation */}
             <FloatingNavbar />
 
             {/* Sections */}
-            <main className="relative">
+            <main className="w-full">
               {/* Hero */}
               <HeroSection />
 
-              {/* Metrics Bar */}
-              <MetricsBar />
+              {/* Metrics */}
+              <section className="w-full border-t border-white/5 border-b border-white/5 bg-black">
+                <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+                  <MetricsBar />
+                </div>
+              </section>
 
-              {/* Why This Property */}
-              <WhySection />
+              {/* WHY */}
+              <section className="py-20 sm:py-28">
+                <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+                  <WhySection />
+                </div>
+              </section>
 
               <SectionDivider text="Retail Excellence" />
 
-              {/* Retail Ecosystem */}
-              <RetailSection />
+              {/* RETAIL */}
+              <section className="py-20 sm:py-28">
+                <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+                  <RetailSection />
+                </div>
+              </section>
 
               <SectionDivider text="Luxury Experience" />
 
-              {/* Luxury */}
-              <LuxurySection />
+              {/* LUXURY */}
+              <section className="py-20 sm:py-28">
+                <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+                  <LuxurySection />
+                </div>
+              </section>
 
               <SectionDivider text="Culinary World" />
 
-              {/* Dining */}
-              <DiningSection />
+              {/* DINING */}
+              <section className="py-20 sm:py-28">
+                <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+                  <DiningSection />
+                </div>
+              </section>
 
               <SectionDivider text="Entertainment" />
 
-              {/* Entertainment */}
-              <EntertainmentSection />
+              {/* ENTERTAINMENT */}
+              <section className="py-20 sm:py-28">
+                <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+                  <EntertainmentSection />
+                </div>
+              </section>
 
               <SectionDivider text="Events & Partnerships" />
 
-              {/* Events & Sponsorship */}
-              <EventsSection />
+              {/* EVENTS */}
+              <section className="py-20 sm:py-28">
+                <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+                  <EventsSection />
+                </div>
+              </section>
 
               <SectionDivider />
 
-              {/* Final CTA */}
-              <CTASection />
+              {/* CTA */}
+              <section className="py-20 sm:py-28">
+                <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-10">
+                  <CTASection />
+                </div>
+              </section>
 
               {/* Footer */}
               <Footer />
